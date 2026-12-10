@@ -1,13 +1,13 @@
 # 👋 Hi, I'm António Miranda Quintas
 
-### Software Engineer | Data Analyst | Business Intelligence Developer
+### Junior Software Developer | JavaScript | React | Next.js | Node.js | NestJS
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F172A,100:2563EB&text=António%20Miranda%20Quintas&fontSize=43&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Solutions%20%7C%20Transforming%20Data%20Into%20Insights&descAlignY=60" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,100:2563EB&text=Ant%C3%B3nio%20Miranda%20Quintas&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Software%20Solutions%20Through%20Code&descAlignY=60" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Data+Analytics+%26+Business+Intelligence;Python+%7C+SQL+%7C+Power+BI;Software+Development+%26+Automation;Building+Solutions+for+Real-World+Problems" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=JavaScript+%7C+React+%7C+Next.js;Node.js+%7C+NestJS+%7C+REST+APIs;Object-Oriented+Programming+%7C+SOLID;Backend+Development+%7C+SQL+Databases;Building+Practical+Software+Solutions" />
 </p>
 
 <p align="center">
@@ -23,162 +23,125 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer from Angola with a strong interest in **Data Analytics, Business Intelligence, Software Development, and Process Automation**.
+I'm a Junior Software Developer from Angola, passionate about building digital products, developing web applications, and solving real-world problems through technology.
 
-My work combines software engineering principles with data-driven problem-solving. I enjoy transforming business requirements into functional digital solutions, building data pipelines, developing analytical dashboards, and creating applications that solve real-world challenges.
+My experience involves working with JavaScript, React, Next.js, Node.js, and NestJS, contributing to frontend and backend development, API integration, database management, and application functionality.
 
-Throughout my professional journey, I've been involved in projects across different industries, including technology, education, consulting, digital marketing, and data analytics.
+I have a strong interest in software engineering fundamentals, particularly:
 
-**What I work with:**
+- Object-Oriented Programming (OOP).
+- SOLID principles and clean code.
+- JavaScript fundamentals and modern syntax.
+- Component-based development with React.
+- Application development with Next.js.
+- RESTful APIs and CRUD operations.
+- Relational databases and SQL.
+- Backend architecture and application logic.
 
-- 📊 Data Analytics & Business Intelligence
-- 🐍 Python & Data Processing
-- 🗄️ SQL & Database Management
-- 📈 Power BI & Data Visualization
-- ⚙️ ETL Pipelines & Process Automation
-- 💻 Full-Stack Web Development
-- 🤖 Machine Learning & Data Science
-- ☁️ APIs, Backend Systems & Cloud Technologies
-
-I'm particularly interested in opportunities where technology and data can improve business processes and support better decision-making.
+I enjoy learning new technologies, collaborating with development teams, and continuously improving my ability to transform requirements into functional software solutions.
 
 ---
 
-## 🚀 Real-World Projects
+## 🚀 Software Development Projects
 
-A selection of digital products, business solutions, analytical projects, and platforms I've developed or contributed to.
+### 01. Xicola — E-learning Platform
 
-## 💻 Software Engineering & Digital Solutions
+**Backend Development | API Integration | Database Management**
 
-### 01. CODANG — Corporate Website
+Contributed to the development of an educational platform designed to connect students, educators, and learning opportunities in Angola.
 
-**Institutional Website & Digital Presence**
-
-Contributed to the development and evolution of the digital presence of CODANG, an Angolan consulting company.
-
-**Project highlights:**
-- Institutional website development and improvements.
-- Responsive user interface.
-- Corporate information and service presentation.
-- Website maintenance and deployment activities.
-
-**Technologies:** Web Development · Next.js
-
-🌐 [Visit CODANG](https://codang.co.ao/)
-
----
-
-### 02. INNOSPHERE — Digital Solutions
-
-**Technology & Digital Business**
-
-My entrepreneurial project, focused on delivering technology and digital communication solutions.
-
-**Project highlights:**
-- Corporate website and digital presence.
-- Web development and software solutions.
-- Digital services presentation.
-- Business-oriented technology solutions.
-
-**Technologies:** Next.js · Web Development · Digital Solutions
-
-🌐 [Visit INNOSPHERE](https://innospherelda.com/)
-
----
-
-### 03. Xicola — E-learning Platform
-
-**Online Education Platform**
-
-A digital learning platform designed to connect students, educators, and educational opportunities in Angola.
-
-**Project highlights:**
-- Backend application development.
+**Technical contributions:**
+- Backend development using NestJS.
 - API architecture and integration.
-- Database management.
+- Database management with Prisma ORM.
 - Authentication and user management.
+- Integration with Cloudinary.
 - AI-powered chat functionality.
 
-**Technologies:** NestJS · Prisma · PostgreSQL · Supabase · Cloudinary · JWT
+**Technologies:**
+
+`Node.js` `NestJS` `TypeScript` `Prisma` `PostgreSQL` `Supabase` `JWT` `Cloudinary`
 
 🌐 [Visit Xicola](https://xicola.ao/)
 
 ---
 
+### 02. CODANG — Corporate Website
+
+**Frontend Development | Web Applications**
+
+Contributed to the development and improvement of the digital presence of CODANG, an Angolan consulting company.
+
+**Technical contributions:**
+- Website development using Next.js.
+- Responsive interface implementation.
+- Website structure and component development.
+- Corporate content presentation.
+- Website maintenance and deployment.
+
+**Technologies:**
+
+`Next.js` `React` `JavaScript` `Tailwind CSS`
+
+🌐 [Visit CODANG](https://codang.co.ao/)
+
+---
+
+### 03. INNOSPHERE — Digital Solutions
+
+**Software Development | Technology Solutions**
+
+My entrepreneurial technology project, focused on delivering digital solutions to businesses.
+
+**Project highlights:**
+- Corporate website development.
+- Web application development.
+- Digital solutions and technology services.
+- Website maintenance and technical support.
+
+**Technologies:**
+
+`Next.js` `React` `JavaScript` `Web Development`
+
+🌐 [Visit INNOSPHERE](https://innospherelda.com/)
+
+---
+
 ### 04. DelfiKitandeira — Price Comparison Platform
 
-**Market Intelligence & Price Comparison**
+**Web Development | Data Presentation**
 
-A platform designed to help consumers compare prices of essential products across local markets in Luanda.
+A digital platform designed to help consumers compare prices of essential products across local markets in Luanda.
 
 **Project highlights:**
 - Product catalogue.
-- Market comparison.
 - Product categorization.
-- Price information visualization.
-- Consumer-oriented digital experience.
+- Market price comparison.
+- Information presentation and user experience.
 
-**Technologies:** React · Web Development
+**Technologies:**
 
-🌐 [Visit DelfiKitandeira](https://delfikitandeira.vercel.app/)
+`React` `JavaScript` `Web Development`
 
----
-
-### 05. Kulandela Nginga — Sustainable Tourism
-
-**Digital Tourism Platform**
-
-A digital project focused on sustainable tourism and the presentation of tourism-related experiences.
-
-**Project highlights:**
-- Digital platform development.
-- Tourism-oriented user experience.
-- Online information presentation.
-- Digital product development.
-
-**Technologies:** Web Development
-
-🌐 [Visit Kulandela Nginga](https://project-kulandela-nginga.vercel.app/)
+🌐 [Visit Project](https://delfikitandeira.vercel.app/)
 
 ---
 
-### 06. Strawti — Technology Blog
+## 📊 Data Analytics & Automation Projects
 
-**Mobile Development & Technology Content**
+### 05. BNA Exchange Rates & LUIBOR — ETL/RPA Automation
 
-A technology blog focused on mobile application development, digital products, and software development insights.
+**Python | SQL | Data Processing**
 
-**Project highlights:**
-- Technology content presentation.
-- Article organization.
-- Responsive blog experience.
-- Digital publishing platform.
+An automation project focused on collecting, processing, validating, and storing financial information.
 
-**Technologies:** Web Development · Content Management
-
-🌐 [Visit Strawti Blog](https://blog.strawti.com.br/)
-
----
-
-## 📊 Data Analytics & Business Intelligence
-
-### 07. BNA Exchange Rates & LUIBOR — ETL/RPA Automation
-
-**Financial Data Processing & Business Intelligence**
-
-An analytical and automation project focused on collecting, processing, validating, and structuring financial data related to exchange rates and LUIBOR indicators.
-
-**Business problem:**
-
-Financial information requires consistent collection, organization, and validation before it can be used for reporting and decision-making.
-
-**Solution implemented:**
-- Automated data collection and processing.
+**Implementation:**
+- Automated data collection.
 - Data cleaning and transformation using Pandas.
 - Data validation and quality checks.
 - Structured storage using SQLite.
 - Automated HTML reporting.
-- Integration with Power BI for data visualization.
+- Power BI integration.
 
 **Technologies:**
 
@@ -186,19 +149,18 @@ Financial information requires consistent collection, organization, and validati
 
 ---
 
-### 08. Customer Segmentation — K-Means Clustering
+### 06. Customer Segmentation — K-Means Clustering
 
-**Machine Learning & Customer Analytics**
+**Data Science | Machine Learning**
 
-An analytical project using unsupervised machine learning to identify customer segments based on behavioral characteristics.
+An analytical project using unsupervised machine learning to identify customer segments.
 
-**Project highlights:**
+**Implementation:**
 - Data preprocessing.
 - Exploratory Data Analysis.
 - Feature preparation.
 - K-Means clustering.
-- Customer group identification.
-- Analytical visualization.
+- Data visualization.
 
 **Technologies:**
 
@@ -206,19 +168,18 @@ An analytical project using unsupervised machine learning to identify customer s
 
 ---
 
-### 09. CastBrick — Social Media Analytics Dashboard
+### 07. CastBrick — Social Media Analytics Dashboard
 
-**Business Intelligence & Marketing Analytics**
+**Business Intelligence | Power BI**
 
 A Business Intelligence project focused on analyzing social media performance across Facebook, Instagram, and LinkedIn.
 
-**Project highlights:**
+**Implementation:**
 - Data preparation and modeling.
-- Social media performance indicators.
+- KPI development.
+- DAX measures.
 - 28-day and 90-day reporting periods.
-- DAX measures and KPI development.
-- Historical and daily metric analysis.
-- Interactive Power BI dashboards.
+- Interactive dashboards.
 
 **Technologies:**
 
@@ -231,40 +192,36 @@ A Business Intelligence project focused on analyzing social media performance ac
 ### Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php" />
-</p>
-
-### Data Analytics & Data Science
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-</p>
-
-### Business Intelligence & Databases
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
-
-### Backend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,php" />
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,php" />
 </p>
 
 ### Frontend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" />
 </p>
+
+### Backend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" />
+</p>
+
+### Databases & ORM
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,prisma" />
+</p>
+
+### Software Engineering Concepts
+
+- Object-Oriented Programming (OOP).
+- SOLID Principles.
+- Clean Code fundamentals.
+- REST API Architecture.
+- CRUD Operations.
+- Relational Database Concepts.
+- Git and Version Control.
 
 ### Tools & Infrastructure
 
@@ -280,14 +237,14 @@ A Business Intelligence project focused on analyzing social media performance ac
 - **Data Science Academy** — Power BI & Data Science (72 hours).
 - **LAL Language Centres, Cape Town** — English Language Course, Upper-Intermediate (B2).
 
-**Currently expanding my knowledge in:**
+### Currently Improving My Skills In
 
-- Advanced SQL and Data Modeling.
-- Data Engineering.
-- Machine Learning.
-- Statistics for Data Analysis.
-- Microsoft Fabric.
-- Cloud Data Services.
+- Advanced JavaScript.
+- React and Next.js.
+- Backend development with Node.js and NestJS.
+- SQL and relational database design.
+- Software architecture and SOLID principles.
+- API development and integration.
 
 ---
 
@@ -304,37 +261,20 @@ A Business Intelligence project focused on analyzing social media performance ac
 
 ---
 
-## 📊 GitHub Activity Graph
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mirand43&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Mirand43/Mirand43/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>
-
----
-
 ## 🎯 Professional Goals
 
-- Build practical Data Analytics and Business Intelligence solutions.
-- Develop reliable and scalable software applications.
-- Improve my expertise in Python, SQL, and Power BI.
-- Expand my knowledge of Data Engineering and Machine Learning.
-- Contribute to meaningful technology projects.
-- Collaborate with international development teams.
-- Continue growing as a Software Engineer and Data Professional.
+- Develop reliable and maintainable software applications.
+- Strengthen my expertise in JavaScript, React, and Next.js.
+- Build scalable backend applications and REST APIs.
+- Improve my knowledge of database design and SQL.
+- Apply software engineering principles to real-world projects.
+- Collaborate with development teams and contribute to meaningful products.
 
 ---
 
 ## 🌎 Let's Connect
 
-I'm open to professional opportunities, internships, collaborations, and projects involving software development, data analytics, and business intelligence.
+I'm open to Junior Developer opportunities, internships, collaborations, and software development projects.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/antoniomirandaquintas">
@@ -362,9 +302,7 @@ I'm open to professional opportunities, internships, collaborations, and project
 ---
 
 <p align="center">
-  <i>"Without data, you're just another person with an opinion."</i>
-  <br />
-  — W. Edwards Deming
+  <i>"Great software is built through continuous learning, collaboration, and problem-solving."</i>
 </p>
 
 <p align="center">
